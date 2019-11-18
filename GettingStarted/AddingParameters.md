@@ -7,6 +7,8 @@
 
 See the code file:
 
+![DecreasingCrosses](./GettingStarted/DecreasingCrosses.png)  
+
 `O:\Computer Science\STAFF FOLDERS\Mr Gadsby\TurtleGraphicsCodeClub\TurtleCrosses`
 
 I have added two functions; `DrawCross(size)` and `PositionCrosses(halfScreenWidth, pensize)`
