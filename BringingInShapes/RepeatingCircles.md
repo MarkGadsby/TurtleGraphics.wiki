@@ -5,6 +5,8 @@
 
 ## The Olympic Rings
 
+
+
 Given that:
 
  1. The rings are positioned at: (-180, 0), (0,0), (180,0),(-90,-90) and (90,-90). 
