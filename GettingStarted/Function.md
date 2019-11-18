@@ -31,8 +31,7 @@
   `DrawCross()`  
 
   to draw crosses in each of the four quadrants in the screen?
-![](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted/GettingStarted/Crosses.png "Crosses")
 
-  ![](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted/GettingStarted/Crosses.png "Screen Shot")  
+![](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted/GettingStarted/Crosses.png "Crosses")
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
