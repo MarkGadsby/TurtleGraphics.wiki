@@ -1,31 +1,26 @@
-Recursive circles with Turtle Graphics in Python
-================================================
+[Python Turtle Help](https://docs.python.org/3.8/library/turtle.html#module-turtle)  
+[Colour Swatch](https://social.technet.microsoft.com/wiki/contents/articles/23237.small-basic-getting-started-guide-appendix-b-colors.aspx)
 
-To get the turtle graphic library into your code use:
+# Turtle Graphics with Python
 
-_from turtle import *_
+## Recursive circles
 
-You can find all the latest help [HERE][helplink]:
-
-[helplink]:https://docs.python.org/3.7/library/turtle.html
-	
-	a little way down is list of Turtle methods, some for turtle motion (move and draw)
-
----
----
 **Challenge:** Using the circle method can you write some code to draw a circle with a 100 pixel radius?
 
-**Observation:** Note where the drawing starts and stops and in which direction the Turtle is pointing when it’s first initialised.
+**Observation:** Note where the drawing starts and stops and in which direction the Turtle is pointing when itâ€™s first initialised.
 
 **Enhancement:** Can you find the methods needed to make the circle draw in a particular colour, line width and speed?
 
+
+
+
 ---
 ---
-**Challenge:** Draw concentric circles, that’s circles decreasing in size inside each other. Think about using a while loop with the value for the radius as the controlling variable.
+**Challenge:** Draw concentric circles, thatâ€™s circles decreasing in size inside each other. Think about using a while loop with the value for the radius as the controlling variable.
 
 **Observation:** Are the circles all inside each other but not centred?
 
-**Enhancement:** Can we ‘wrap’ the circle() function so that each circle is drawn from it’s centre? Such a enhanced function could go in separate ‘module’ to be imported wherever we need it. 
+**Enhancement:** Can we â€˜wrapâ€™ the circle() function so that each circle is drawn from itâ€™s centre? Such a enhanced function could go in separate â€˜moduleâ€™ to be imported wherever we need it. 
 
 ---
 ---
