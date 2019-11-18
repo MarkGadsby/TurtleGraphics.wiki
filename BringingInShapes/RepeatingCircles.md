@@ -19,7 +19,7 @@ Can you use `penup() setpos() pendown() pencolor() and circle()` to draw them on
 
 See the code file:
 
-`O:\Computer Science\STAFF FOLDERS\Mr Gadsby\TurtleGraphicsCodeClub\TubeOfCircles`
+[TubeOfCircles](https://github.com/MarkGadsby/TurtleGraphics/blob/master/Circles/TubeOfCircles.py)
 
  1. See what the code does.
  2. Experiment with uncommenting the commended lines of code.
