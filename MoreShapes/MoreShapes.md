@@ -5,21 +5,11 @@
 
 ## More Shapes
 
-Given that:
+There is starter code for more different shapes and patterns on these links:
 
- 1. The rings are positioned at: (-180, 0), (0,0), (180,0),(-90,-90) and (90,-90).
- 2. Their colors are blue, black, red, yellow and lime.
- 3. The radius of each ring is 80.
 
-Can you use `penup() setpos() pendown() pencolor() and circle()` to draw them on the screen?
-
-## Repeating Circles
-
-See the code file:
-
-`O:\Computer Science\STAFF FOLDERS\Mr Gadsby\TurtleGraphicsCodeClub\TubeOfCircles`
 
  1. See what the code does.
- 2. Experiment with uncommenting the commended lines of code.
+ 2. Experiment with changing parameters, colors and loops.
 
-[Home](https://github.com/MarkGadsby/Code/wiki)
+[Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
