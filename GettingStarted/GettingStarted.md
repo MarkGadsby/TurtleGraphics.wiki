@@ -36,5 +36,5 @@
 8. Can you edit the code to make elsa draw a longer line?
 9. Can you edit the code to make elsa move backwards?  
 
-[Next, Adding colours](https://github.com/MarkGadsby/Code/wiki/AddingColours)
+[Next, Adding colours](https://github.com/MarkGadsby/TurtleGraphics/wiki/AddingColours)
 
