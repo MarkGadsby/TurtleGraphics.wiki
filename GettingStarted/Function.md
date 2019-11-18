@@ -32,6 +32,6 @@
 
   to draw crosses in each of the four quadrants in the screen?
 
-![](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted/GettingStarted/Crosses.png "Crosses")
+![](Crosses.png "Crosses")
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
