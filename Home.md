@@ -1,6 +1,6 @@
 # Turtle Graphics with Python
 
-1. [Getting Started](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted)
+1. [Getting Started](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted)  
   1.1 [Adding Colours](https://github.com/MarkGadsby/TurtleGraphics/wiki/AddingColours)  
   1.2 [Screen Coordinates](https://github.com/MarkGadsby/TurtleGraphics/wiki/Coordinates)  
   1.3 [Adding a function](https://github.com/MarkGadsby/TurtleGraphics/wiki/Function)  
