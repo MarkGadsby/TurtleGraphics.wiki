@@ -28,4 +28,4 @@
 
 6. Experiment with using different colors for the pen and background.   
 
-[Next, Understanding coordinates](https://github.com/MarkGadsby/Code/wiki/Coordinates)
+[Next, Understanding coordinates](https://github.com/MarkGadsby/TurtleGraphics/wiki/Coordinates)
