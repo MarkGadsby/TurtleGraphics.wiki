@@ -9,7 +9,7 @@ There is starter code for more different shapes and patterns on these links:
 
 [PlainTriangle](https://github.com/MarkGadsby/TurtleGraphics/blob/master/MoreShapes/Triangle.py)
 [Nautilus](https://github.com/MarkGadsby/TurtleGraphics/blob/master/MoreShapes/Nautilus.py)
-[OffsetSquares](https://github.com/MarkGadsby/TurtleGraphics/blob/master/MoreShapes/OffestSquares.py)
+[OffsetSquares](https://github.com/MarkGadsby/TurtleGraphics/blob/master/MoreShapes/OffsetSquares.py)
 [Recursive Star](https://github.com/MarkGadsby/TurtleGraphics/blob/master/MoreShapes/RecursiveStar.py)
 
  1. See what the code does.
