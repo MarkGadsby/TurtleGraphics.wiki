@@ -5,9 +5,9 @@
 
 ## Adding parameters to a function
 
-See the code file:
-
 ![DecreasingCrosses](./GettingStarted/DecreasingCrosses.png)  
+
+See the code file:
 
 `O:\Computer Science\STAFF FOLDERS\Mr Gadsby\TurtleGraphicsCodeClub\TurtleCrosses`
 
