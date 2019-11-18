@@ -10,18 +10,7 @@
 
 ![DrawCross](./GettingStarted/DrawCross.png)  
 
-![DrawCross](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted/DrawCross.png)  
-
- `def DrawCross():`   
-`__elsa.forward(30)`  
-`__elsa.backward(60)`   
-`__elsa.forward(30)`  
-`__elsa.left(90)`  
-`__elsa.forward(30)`  
-`__elsa.backward(60)`  
-`__elsa.forward(30)`
-
-    - TIP - the DrawCross() function has to defined in your code 'before' you can call it. So place DrawCross() near the top of your file.   
+> TIP - the DrawCross() function has to defined in your code 'before' you can call it. So place DrawCross() near the top of your file.   
 
 1. Add `DrawCross()` to your code and call it draw a cross in the middle of the screen
 
