@@ -32,4 +32,4 @@
 
 5. Can use the functions called `elsa.penup()` and `elsa.pendown()` to make sure only the cross is drawn?  
 
-[Next, Adding a function](https://github.com/MarkGadsby/Code/wiki/Function)
+[Next, Adding a function](https://github.com/MarkGadsby/TurtleGraphics/wiki/Function)
