@@ -8,6 +8,7 @@
  - If we want to be able draw a number of crosses in different positions on the screen. It means repeating the cross drawing code, but there is a much better way to this
  - We can create a **function** called DrawCross() like this
 
+![DrawCross](/wiki/GettingStarted/DrawCross.png)  
 ![DrawCross](https://github.com/MarkGadsby/TurtleGraphics/wiki/GettingStarted/DrawCross.png)  
 
  `def DrawCross():`   
