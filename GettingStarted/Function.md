@@ -34,7 +34,8 @@
 
   to draw crosses in each of the four quadrants in the screen?
 
-![Kiku](Function/DrawCross.png)
+
+![Kiku](https://github.com/MarkGadsby/TurtleGraphics/wiki/Function/DrawCross.png)
 
 ![]([https://github.com/MarkGadsby/TurtleGraphics/wiki/Function/DrawCross.png])
 
