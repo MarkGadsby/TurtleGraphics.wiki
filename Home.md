@@ -6,3 +6,4 @@
   1.3 [Adding a function](https://github.com/MarkGadsby/TurtleGraphics/wiki/Function)  
   1.4 [Adding parameters](https://github.com/MarkGadsby/TurtleGraphics/wiki/AddingParameters) 
 2. [Repeating circles](https://github.com/MarkGadsby/TurtleGraphics/wiki/RepeatingCircles)
+3. [More shapes](https://github.com/MarkGadsby/TurtleGraphics/wiki/MoreShapes)
