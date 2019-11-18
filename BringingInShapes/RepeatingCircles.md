@@ -5,7 +5,7 @@
 
 ## The Olympic Rings
 
-
+![Rings](./BringingInShapes/Rings.png)
 
 Given that:
 
