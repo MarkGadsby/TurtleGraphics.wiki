@@ -25,7 +25,7 @@ This means we complete a full circle because 10 times 36 is 360 degrees, a full 
 The code for the flower is [here,](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Flower.py) you can see how I have placed all the flower drawing code in its own function called `DrawFlower()`  
 
 
-Remember how we worked out the 360 degree rotation? The amount of rotation is just the number of petals divided by 360. This means we can add a parameter to the function called `DrawFlower(nPetals).` nPetals is the number of petals we would like. We can also use the `setpos()` turtle function to move to various positions on the screen.
+Remember how we worked out the 360 degree rotation? The amount of rotation is just the number of petals divided by 360. This means we can add a parameter to `DrawFlower()` called nPetals like this, `DrawFlower(nPetals).` nPetals is the number of petals we would like. We can also use the `setpos()` turtle function to move to various positions on the screen.
 
 ![VariousPetals](./Images/RandomPetals.png)  
 
