@@ -7,7 +7,7 @@
 
 ![Petal](./Images/Petal.png)  
 ![Flower](./Images/Flower.png)  
-![VariousPetals](./Images/VariousPetals.png)  
-![RandomPetals](./Images/RandomPetals.png)  
+![VariousPetals](./Images/RandomPetals.png)  
+![RandomPetals](./Images/VariousPetals.png)  
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
