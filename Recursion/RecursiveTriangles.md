@@ -7,11 +7,11 @@
 
 ### Sierpinski triangles
 
-This is a image of a Sierpinski triangle broken down by five levels.
+This is a image of a Sierpinski triangle broken down by five levels:
 
 ![SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
 
-The rules of a Sierpinski triangle are that given draw an outer equilateral triangle you than shrink the triangle by half in terms of height and width and make three copies. These copies are positioned so that each triangle touches the two other triangles at a corner.
+The rules of a Sierpinski triangle are that you draw an outer equilateral triangle. Then you shrink the triangle by half in terms of height and width and make three copies. These copies are positioned so that each triangle touches the two other triangles at a corner.
 
 You can read more about Sierpinski triangles [here](https://en.wikipedia.org/wiki/Sierpiński_triangle) 
 
