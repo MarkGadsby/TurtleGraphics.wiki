@@ -24,9 +24,7 @@ This means we complete a full circle because 10 times 36 is 360 degrees, a full 
 
 In the code here:
 
-[Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Flower.py)
-
-..you can see how I have placed all the flower drawing code in it's own function called `DrawFlower()`
+[Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Flower.py) you can see how I have placed all the flower drawing code in its own function called `DrawFlower()`
 
 
 ![VariousPetals](./Images/RandomPetals.png)  
