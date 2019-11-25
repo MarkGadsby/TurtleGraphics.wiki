@@ -3,8 +3,11 @@
 
 # Turtle Graphics with Python
 
-## More Shapes
+Before we write our snowflakes lets start by thinking about drawing a flower with a variety of petals.
 
+## Drawing a flower
+
+The first thing a flower needs is petal like this one:
 ![Petal](./Images/Petal.png)
 
 [Petal](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Petal.py)
