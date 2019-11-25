@@ -7,4 +7,6 @@
 
 ![SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
 
+[Petal](https://github.com/MarkGadsby/TurtleGraphics/blob/master/RecursiveTriangles/SierpinskiTriangles.py)
+
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
