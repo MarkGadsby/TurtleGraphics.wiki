@@ -15,7 +15,8 @@ The rules of a Sierpinski triangle are that you draw an outer equilateral triang
 
 You can read more about Sierpinski triangles [here.](https://en.wikipedia.org/wiki/Sierpiński_triangle) 
 
-To get my code:
+To get my code:  
+
 [Sierpinski Triangles](https://github.com/MarkGadsby/TurtleGraphics/blob/master/RecursiveTriangles/SierpinskiTriangles.py)
 
 1. Look at the line that calls the function `SierpinskiTriangles()` and experiment with the second two arguments.
