@@ -5,7 +5,7 @@
 
 ## Recursive triangles
 
-[Triangles](https://github.com/MarkGadsby/TurtleGraphics/blob/master/RecursiveTriangles/SierpinskiTriangles.py)  
+[SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
 
 ![DecreasingCrosses](./Recursion/RecursiveCircles.png)
 
