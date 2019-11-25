@@ -7,7 +7,7 @@ Before we write our snowflakes lets start by thinking about drawing a flower wit
 
 ## Drawing a flower
 
-The first thing a flower needs is petal like this one:
+The first thing a flower needs is petal like this one:  
 ![Petal](./Images/Petal.png)
 
 [Petal](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Petal.py)
