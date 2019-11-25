@@ -39,6 +39,6 @@ The final code is here:
 
 [Flowers with random petals](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FlowerRandomPetals.py)
 
-Now we are ready to bring in new functions to draw snowflakes with random dimensions.
+Now we are ready to bring in new functions to draw snowflakes with random dimensions to.
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
