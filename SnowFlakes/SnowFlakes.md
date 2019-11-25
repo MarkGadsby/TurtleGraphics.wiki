@@ -11,9 +11,12 @@ The first thing a flower needs is petal like this one:
  
 ![Petal](./Images/Petal.png)
 
+The code for it here:
+[Petal code](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Petal.py)
 
+It is a bit like the drawing an offset square, can you see how the shape is drawn in two halves?
 
-[Petal](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Petal.py)
+ 
   
 ![Flower](./Images/Flower.png)  
 
