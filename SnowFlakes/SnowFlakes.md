@@ -5,8 +5,9 @@
 
 ## More Shapes
 
-There is starter code for more different shapes and patterns on these links:
-
 ![Petal](./Images/Petal.png)  
+![Flower](./Images/FLower.png)  
+![VariousPetals](./Images/VariousPetals.png)  
+![RandomPetals](./Images/RandonPetals.png)  
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
