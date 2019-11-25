@@ -5,7 +5,7 @@
 
 ## Recursive triangles
 
-[SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
+![SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
 
 ![DecreasingCrosses](./Recursion/RecursiveCircles.png)
 
