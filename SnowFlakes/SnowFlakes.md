@@ -28,10 +28,17 @@ The code for the flower is [here,](https://github.com/MarkGadsby/TurtleGraphics/
 Remember how we worked out the 360 degree rotation? The amount of rotation is just the number of petals divided by 360. This means we can add a parameter to the function called `DrawFlower(nPetals).` nPetals is the number of petals we would like. We can also use the `setpos()` turtle function to move to various positions on the screen.
 
 ![VariousPetals](./Images/RandomPetals.png)  
+
 The code for this is [here.](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FlowerVariousPetals.py) Experiment with setting different numbers of petals each time you call `DrawFlower`
+
+The final change to this code in this section to make the number random. For this we can use the `randint` function from the `random` library. I each call to `DrawFlower(nPetals)` we generate a new random number between two values.
 
 ![RandomPetals](./Images/VariousPetals.png)  
 
-[Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FlowerRandomPetals.py)
+The final code is here:
+
+[Flowers with random petals](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FlowerRandomPetals.py)
+
+Now we ready to bring in new functions to draw snowflakes with random dimensions.
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
