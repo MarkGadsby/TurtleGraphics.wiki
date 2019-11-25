@@ -6,8 +6,8 @@
 ## More Shapes
 
 ![Petal](./Images/Petal.png)  
-![Flower](./Images/FLower.png)  
+![Flower](./Images/Flower.png)  
 ![VariousPetals](./Images/VariousPetals.png)  
-![RandomPetals](./Images/RandonPetals.png)  
+![RandomPetals](./Images/RandomPetals.png)  
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
