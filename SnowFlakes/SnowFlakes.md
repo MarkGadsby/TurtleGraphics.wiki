@@ -14,6 +14,11 @@
 [Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Flower.py)
 
 ![VariousPetals](./Images/RandomPetals.png)  
+
+[Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FlowerVariousPetals.py)
+
 ![RandomPetals](./Images/VariousPetals.png)  
+
+[Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FlowerRandomPetals.py)
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
