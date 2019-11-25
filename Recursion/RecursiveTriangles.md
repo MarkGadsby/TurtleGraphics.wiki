@@ -5,6 +5,16 @@
 
 ## Recursive triangles
 
+Shrink the triangle to 
+1
+/
+2
+height and 
+1
+/
+2
+width, make three copies, and position the three shrunken triangles so that each triangle touches the two other triangles at a corner
+
 ![SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
 
 [Sierpinski Triangles](https://github.com/MarkGadsby/TurtleGraphics/blob/master/RecursiveTriangles/SierpinskiTriangles.py)
