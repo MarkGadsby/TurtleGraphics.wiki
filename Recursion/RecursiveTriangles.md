@@ -7,6 +7,4 @@
 
 ![SierpinskiTriangles](./Images/SierpinskiTriangles.png)  
 
-![DecreasingCrosses](./Recursion/RecursiveCircles.png)
-
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
