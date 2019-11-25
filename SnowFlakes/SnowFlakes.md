@@ -16,11 +16,18 @@ The code for it here:
 
 It is a bit like the drawing an offset square, can you see how the shape is drawn in two halves?
 
- 
-  
+If I put the petal drawing code inside another `for` loop we can draw 10 petals and rotate by 36 degrees each time.
+
+This means we complete a full circle because 10 times 36 is 360 degrees, a full circle.
+
 ![Flower](./Images/Flower.png)  
 
+In the code here:
+
 [Flower](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Flower.py)
+
+..you can see how I have placed all the flower drawing code in it's own function called `DrawFlower()`
+
 
 ![VariousPetals](./Images/RandomPetals.png)  
 
