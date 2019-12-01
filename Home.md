@@ -10,5 +10,5 @@
 4. [Recursive Circles](https://github.com/MarkGadsby/TurtleGraphics/wiki/RecursiveCircles)
 5. [Recursive Triangles](https://github.com/MarkGadsby/TurtleGraphics/wiki/RecursiveTriangles)
 6. [Lets get moving](https://github.com/MarkGadsby/TurtleGraphics/wiki/LetsGetMoving)
-7. [Snow Flakes](https://github.com/MarkGadsby/TurtleGraphics/wiki/FlowerFirst)  
-  7.1 [Snow Flakes](https://github.com/MarkGadsby/TurtleGraphics/wiki/SnowFlakes)  
+7. [Flowers and Snowflakes](https://github.com/MarkGadsby/TurtleGraphics/wiki/FlowerFirst)  
+  7.1 [Snowflakes](https://github.com/MarkGadsby/TurtleGraphics/wiki/SnowFlakes)  
