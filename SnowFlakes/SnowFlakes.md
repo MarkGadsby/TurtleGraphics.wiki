@@ -14,11 +14,11 @@ Just like a flower is made up of petals a snowflake is made up of *branches*. Bu
 The code for it is here for you:
 [Splay code](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Splay.py)
 
-Then we can line up these splays to form a **branch**.
+Then we can line up these splays to form a **branch** like this:
 
 ![Branch](./Images/SnowflakeBranch.png)
 
-The code for it here:
+Here is the code for it:
 [Branch code](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Branch.py)
 
 If we put the branch drawing code inside a `for` loop we can draw 8 branches and rotate by 36 degrees each time.
