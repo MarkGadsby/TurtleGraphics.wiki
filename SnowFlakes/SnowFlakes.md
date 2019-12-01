@@ -11,7 +11,7 @@ Just like a flower is made up of petals a snowflake is made up of *branches*. Bu
 
 ![Splay](./Images/SnowflakeSplay.png)
 
-The code for it here:
+The code for it is here for you:
 [Splay code](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Splay.py)
 
 Then we can line up these splays to form a **branch**.
