@@ -11,7 +11,9 @@ All animation (indeed, all moving pictures) is fundamentally nothing more than c
 
 If we call `Screen.tracer()` we can take control of drawing the screen. We can then call `Screen.update()` when we want to redraw to the screen. This can be taken a little further by using the `Screen.ontimer()` function which allows us to define a `frame()` function which will be called every few milliseconds. Just like running a film.
 
-But first lets get a ball on the screen, see the code [here, Ball on screen](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsgetMoving/BallOnScreen.py)
+But first lets get a ball on the screen, see the code [here, Ball on screen](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsGetMoving/BallOnScreen.py)
+
+
 
 We can make it look like the ball is filled with helium if we add call to new function called `update_ball_position()` every frame.  
 
