@@ -21,7 +21,7 @@ Experiment with the variables called ball_move_vert and framerate_ms, can you ma
 
 ![Falling ball](./Images/FallingBall.png)  
 
-Given that we know the coordinates of the screen and ball we can add some code to bounce the ball off the top and bottom of the screen, see the [code here](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsgetMoving/UpDownBounce.py)
+Given that we know the coordinates of the screen and ball we can add some code to bounce the ball off the top and bottom of the screen, see the [code here](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsGetMoving/UpDownBounce.py)
 
 Can you add movement in the horizontal direction as well?
 
