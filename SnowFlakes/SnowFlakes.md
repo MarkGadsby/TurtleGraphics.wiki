@@ -21,9 +21,9 @@ Then we can line up these splays to form a **branch** like this:
 Here is the code for it:
 [Branch code](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/Branch.py)
 
-If we put the branch drawing code inside a `for` loop we can draw 8 branches and rotate by 36 degrees each time.
+If we put the branch drawing code inside a `for` loop we can draw 8 branches and rotate by 45 degrees each time.
 
-This means we complete a full circle because 10 times 36 is 360 degrees, a full circle.
+This means we complete a full circle because 8 times 45 is 360 degrees, a full circle.
 
 ![Snowflake](./Images/Snowflake.png)  
 
