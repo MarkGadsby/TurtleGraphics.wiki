@@ -9,7 +9,7 @@ All animation (indeed, all moving pictures) is fundamentally nothing more than c
 
 ![Running horse](./Images/The_Horse_in_Motion_high_res.jpg)  
 
-If we call `Screen.tracer()` we can take control of drawing the screen. When we then call `Screen.update()` when we want to draw to the screen. We can this a little further by using the `Screen.ontimer()` which allows us to define a `frame()` function which will be called every few milliseconds. Just like running a film.
+If we call `Screen.tracer()` we can take control of drawing the screen. We can then call `Screen.update()` when we want to redraw to the screen. This can be taken a little further by using the `Screen.ontimer()` function which allows us to define a `frame()` function which will be called every few milliseconds. Just like running a film.
 
 But first lets get a ball on the screen, see the code [here, Ball on screen](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsgetMoving/BallOnScreen.py)
 
