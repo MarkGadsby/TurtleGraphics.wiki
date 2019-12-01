@@ -41,6 +41,6 @@ The final code is here:
 
 Now we are ready to bring in new functions to draw snowflakes with random dimensions.
 
-[Next, Snowflakes](https://github.com/MarkGadsby/TurtleGraphics/wiki/Coordinates)
+[Next, Snowflakes](https://github.com/MarkGadsby/TurtleGraphics/wiki/SnowFlakes)
 
 [Home](https://github.com/MarkGadsby/TurtleGraphics/wiki)
