@@ -13,11 +13,9 @@ If we call `Screen.tracer()` we can take control of drawing the screen. We can t
 
 But first lets get a ball on the screen, see the code [here, Ball on screen](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsGetMoving/BallOnScreen.py)
 
-
-
 We can make it look like the ball is filled with helium if we add call to new function called `update_ball_position()` every frame.  
 
-[Helium Ball](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsgetMoving/HotAirBall.py)
+[Helium Ball](https://github.com/MarkGadsby/TurtleGraphics/blob/master/LetsGetMoving/HotAirBall.py)
 
 Experiment with the variables called ball_move_vert and framerate_ms, can you make the ball rise more smoothly?
 
