@@ -27,7 +27,7 @@ This means we complete a full circle because 10 times 36 is 360 degrees, a full 
 
 ![Snowflake](./Images/Snowflake.png)  
 
-The code for the Snowflake is [here,](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/SnowFlake.py)
+The code for the Snowflake is [here](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/SnowFlake.py)
 
 I have than moved the code for drawing a single snowflake to a function called `DrawSnowflake()`. This function will call the`randint` function from the `random` library to generate a number of branches between 4 & 30. So each time we call `DrawSnowflake()` we get a different snowflake. See the code [here.](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/SnowFlakes.py)
 
