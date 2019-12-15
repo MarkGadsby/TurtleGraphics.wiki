@@ -4,7 +4,7 @@
 # Turtle Graphics with Python
 
 Stop dreaming of a white Christmas, and write the code for one like this:
-![White Christmas](./Images/WhiteChristmas.png)
+![White Christmas](./Images/petal.png)
 
 The code for it is here for you:
 [Falling snow code](https://github.com/MarkGadsby/TurtleGraphics/blob/master/SnowFlakes/FallingSnow.py)
